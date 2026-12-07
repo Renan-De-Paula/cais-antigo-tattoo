@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cais Antigo Tattoo Studio | Tatuagem Tradicional & Autoral Old School</title>
+  
+  <!-- SEO & Metatags -->
+  <meta name="description" content="Ateliê de tatuagem autoral especializado no estilo Old School Tradicional americano e oriental. Traço forte, pigmento sólido e biossegurança hospitalar. Agende sua sessão.">
+  <meta name="keywords" content="tatuagem old school, traditional tattoo, tatuador tradicional, tatuagem tradicional sp, flash tattoo, cover up, tatuagem exclusiva">
+  <meta name="author" content="Cais Antigo Tattoo Studio">
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cais Antigo Tattoo Studio | Arte Tradicional Autoral">
+  <meta property="og:description" content="Traço forte, tinta pesada e tradição que dura a vida toda. Confira nosso portfólio e reserve seu projeto no WhatsApp.">
+  <meta property="og:image" content="assets/img/fechamentoBracoShenglong.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+
+  <!-- Google Fonts Clássicas (Cinzel, Plus Jakarta Sans, JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Ícones CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS do Tema Old School (Vintage Timber) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Link de Acessibilidade: Pular para Conteúdo Principal -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+
+  <!-- ===================================================================
+       1. NAVBAR PRINCIPAL DO ESTÚDIO (SEM QUEBRAS INDESEJADAS)
+       =================================================================== -->
+  <header class="main-header" role="banner">
+    <div class="container navbar">
+      <!-- Logo da Marca -->
+      <a href="#inicio" class="logo-brand">
+        <div class="logo-icon">
+          <i class="fa-solid fa-anchor"></i>
+        </div>
+        <div class="logo-text">
+          <h1 class="font-heading" id="hero-heading">CAIS ANTIGO</h1>
+          <span>OLD SCHOOL TATTOO</span>
+        </div>
+      </a>
+
+      <!-- Links de Navegação Desktop (Diretos e Racionais) -->
+      <nav class="desktop-nav" aria-label="Navegação Principal">
+        <ul class="nav-links">
+          <li><a href="#inicio" class="active">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#flashes">Flashes</a></li>
+          <li><a href="#antes-depois">Antes & Depois</a></li>
+          <li><a href="#cuidados">Cuidados</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+      </nav>
+
+      <!-- Ações do Cabeçalho -->
+      <div class="nav-actions">
+        <div class="status-pill">
+          <span class="status-indicator"></span>
+          <span>Aberto Hoje • <time datetime="10:00">10h</time> às <time datetime="20:00">20h</time></span>
+        </div>
+
+        <a href="#orcamento" class="btn btn-primary nav-cta">
+          <i class="fa-brands fa-whatsapp"></i> <span>Pedir Orçamento</span>
+        </a>
+
+        <!-- Botão Menu Mobile -->
+        <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Abrir Menu de Navegação">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       DRAWER MOBILE (MENU LATERAL SUAVE E MODERNO)
+       =================================================================== -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu Mobile">
+    <div class="mobile-drawer-header">
+      <div class="logo-brand">
+        <div class="logo-icon"><i class="fa-solid fa-anchor"></i></div>
+        <div class="logo-text">
+          <span class="font-heading" style="font-size: 1.15rem; font-weight: 800; color: #fff;">CAIS ANTIGO</span>
+          <span style="font-size: 0.65rem; color: var(--primary); letter-spacing: 0.15em;">OLD SCHOOL TATTOO</span>
+        </div>
+      </div>
+      <button class="mobile-drawer-close" id="mobile-close" aria-label="Fechar Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="mobile-drawer-body">
+      <ul class="mobile-drawer-links">
+        <li><a href="#inicio" class="mobile-drawer-link"><i class="fa-solid fa-house text-primary"></i> Início</a></li>
+        <li><a href="#sobre" class="mobile-drawer-link"><i class="fa-solid fa-user-ninja text-primary"></i> Sobre o Tatuador</a></li>
+        <li><a href="#galeria" class="mobile-drawer-link"><i class="fa-solid fa-images text-primary"></i> Galeria Autoral</a></li>
+        <li><a href="#flashes" class="mobile-drawer-link"><i class="fa-solid fa-bolt text-primary"></i> Flashes Disponíveis</a></li>
+        <li><a href="#antes-depois" class="mobile-drawer-link"><i class="fa-solid fa-repeat text-primary"></i> Antes & Depois (Cover-Up)</a></li>
+        <li><a href="#cuidados" class="mobile-drawer-link"><i class="fa-solid fa-heart-pulse text-primary"></i> Guia de Cicatrização</a></li>
+        <li><a href="#faq" class="mobile-drawer-link"><i class="fa-solid fa-circle-question text-primary"></i> Dúvidas Frequentes</a></li>
+      </ul>
+    </div>
+
+    <div class="mobile-drawer-footer">
+      <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento%20no%20Cais%20Antigo%20Tattoo%20Studio." target="_blank" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> Conversar no WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main id="conteudo-principal" role="main">
+
+  <!-- ===================================================================
+       2. HERO SECTION IMPACTANTE
+       =================================================================== -->
+  <section class="hero-section" id="inicio">
+    <div class="container hero-grid">
+      <!-- Conteúdo Textual -->
+      <div class="hero-content">
+        <span class="tag-pill">
+          <i class="fa-solid fa-pen-nib"></i> Ateliê Privado • Tradição & Arte Autoral
+        </span>
+
+        <h1 class="font-heading">
+          Traço Forte, Tinta Pesada e Tradição que Dura a Vida Toda.
+        </h1>
+
+        <p class="hero-subtitle">
+          Especialista em tatuagem <strong>Old School Tradicional americana e oriental</strong>: águias, panteras, adagas, rosas e projetos autorais desenhados milimetricamente para a anatomia do seu corpo.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Cais%20Antigo%20Tattoo%20e%20gostaria%20de%20conversar%20sobre%20uma%20ideia." target="_blank" class="btn btn-primary">
+            <i class="fa-brands fa-whatsapp"></i> Pedir Orçamento no WhatsApp
+          </a>
+          <a href="#galeria" class="btn btn-outline">
+            <i class="fa-solid fa-images"></i> Ver Portfólio Autoral
+          </a>
+        </div>
+
+        <div class="hero-trust-badges">
+          <div class="trust-item">
+            <i class="fa-solid fa-medal"></i>
+            <span>10+ Anos de Bancada</span>
+          </div>
+          <div class="trust-item">
+            <i class="fa-solid fa-shield-virus"></i>
+            <span>Protocolo Hospitalar ANVISA</span>
+          </div>
+          <div class="trust-item">
+            <i class="fa-solid fa-syringe"></i>
+            <span>100% Agulhas Descartáveis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagem Visual Hero -->
+      <figure class="hero-visual">
+        <div class="hero-frame">
+          <img src="assets/img/fechamentoBracoShenglong.png" alt="Tatuagem Fechamento de Braço Shenlong • Cais Antigo Tattoo Studio" loading="eager">
+        </div>
+        <figcaption class="hero-floating-seal">
+          <div class="seal-icon">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+          </div>
+          <div class="seal-text">
+            <strong>Arte 100% Autoral</strong>
+            <span>Sem cópias genéricas do Pinterest</span>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       3. SOBRE O TATUADOR (FILOSOFIA "BOLD WILL HOLD")
+       =================================================================== -->
+  <section class="section-spacing about-section" id="sobre" aria-labelledby="sobre-heading">
+    <div class="container about-grid">
+      <!-- Foto do Artista -->
+      <figure class="about-img-wrap">
+        <img src="assets/img/boldWillHold.png" alt="Bancada e Arte do Cais Antigo Tattoo Studio" loading="lazy">
+        <figcaption class="about-quote-card">
+          <blockquote><p>"Uma tatuagem precisa resistir ao sol, aos anos e à passagem da vida sem se transformar em um borrão. É por isso que o tradicional é eterno."</p></blockquote>
+        </figcaption>
+      </figure>
+
+      <!-- Texto Sobre -->
+      <div class="about-content">
+        <span class="tag-pill">
+          <i class="fa-solid fa-user-ninja"></i> Quem Está por Trás da Agulha
+        </span>
+
+        <h2 class="font-heading" id="sobre-heading">A Tradição "Bold Will Hold" na Sua Pele</h2>
+
+        <p>
+          Somos o <strong>Cais Antigo Tattoo Studio</strong>. Um ateliê autoral com mais de 10 anos de bancada, dedicando cada sessão ao estudo profundo da anatomia humana e da história viva da tatuagem tradicional clássica.
+        </p>
+
+        <p>
+          A filosofia do estilo tradicional se resume em uma máxima: <em>"Bold Will Hold"</em> (o traço forte permanece). Ao contrário de modismos efêmeros que clareiam ou deformam em 3 anos, o Old School usa linhas sólidas, preto pesado e pigmentos saturados testados para durarem décadas intactos na derme.
+        </p>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <i class="fa-solid fa-compass-drafting" aria-hidden="true"></i>
+            <h3>Traço Preciso & Firme</h3>
+            <p>Calibragem exata da agulha para pigmentar sem ferir e sem estourar o traço.</p>
+          </article>
+          <article class="pillar-card">
+            <i class="fa-solid fa-palette" aria-hidden="true"></i>
+            <h3>Pigmentos Importados</h3>
+            <p>Tintas veganas certificadas com alta concentração e resistência aos raios UV.</p>
+          </article>
+          <article class="pillar-card">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <h3>Ambiente 100% Cirúrgico</h3>
+            <p>Barreiras plásticas descartáveis, autoclave biológico e descarte hospitalar.</p>
+          </article>
+          <article class="pillar-card">
+            <i class="fa-solid fa-handshake-angle" aria-hidden="true"></i>
+            <h3>Atendimento Paciente</h3>
+            <p>Sessão privativa, sem correria de estúdio comercial de galeria. Foco total em você.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       4. GALERIA DE TRABALHOS AUTORAIS
+       =================================================================== -->
+  <section class="section-spacing gallery-section" id="galeria" aria-labelledby="galeria-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-images"></i> Portfólio Selecionado</span>
+        <h2 class="font-heading" id="galeria-heading">Trabalhos Feitos para Resistir ao Tempo</h2>
+        <p>Cada projeto é desenhado com exclusividade para encaixar harmoniosamente na musculatura do cliente.</p>
+      </div>
+
+      <!-- Filtros de Categoria -->
+      <nav class="gallery-filters" aria-label="Filtrar galeria de trabalhos autorais">
+        <button class="filter-btn active" data-filter="all">Todas as Tattoos</button>
+        <button class="filter-btn" data-filter="braco">Braço & Mão</button>
+        <button class="filter-btn" data-filter="perna">Perna & Canela</button>
+        <button class="filter-btn" data-filter="tronco">Costas / Grande Porte</button>
+        <button class="filter-btn" data-filter="delicadas">Fineline & Caligrafia</button>
+      </nav>
+
+      <!-- Grade de Imagens da Galeria (Fotos Reais do Artista) -->
+      <div class="gallery-grid">
+        <!-- Item 1: Fechamento de Braço Shenlong -->
+        <figure class="gallery-item" data-category="braco">
+          <img src="assets/img/fechamentoBracoShenglong.png" alt="Fechamento de Braço Shenlong Dragão" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Fechamento Shenlong</strong>
+            <span>Braço Completo • Dragão Oriental & Esferas</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 2: Costas Netuno Colorido -->
+        <figure class="gallery-item" data-category="tronco">
+          <img src="assets/img/costasNetuno.png" alt="Netuno e Fundo do Mar nas Costas" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Netuno & Fundo do Mar</strong>
+            <span>Fechamento Dorsal • Color Sólido & Ruínas</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 3: Cruz do Calvário na Canela -->
+        <figure class="gallery-item" data-category="perna">
+          <img src="assets/img/canelaCrist.png" alt="Cruz do Calvário e Pomba da Paz na Canela" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Cruz do Calvário & Pomba</strong>
+            <span>Canela / Panturrilha • Realismo Preto e Cinza</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 4: Crânio e Fumaça na Mão -->
+        <figure class="gallery-item" data-category="braco">
+          <img src="assets/img/caveiraMao.png" alt="Crânio e Fumaça no Dorso da Mão" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Crânio em Chamas & Fumaça</strong>
+            <span>Dorso da Mão • Black & Grey Anatômico</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 5: Girassol Vibrante no Braço -->
+        <figure class="gallery-item" data-category="braco">
+          <img src="assets/img/bracoGirasol.png" alt="Girassol Vibrante no Ombro e Bíceps" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Girassol Botânico Vibrante</strong>
+            <span>Ombro & Bíceps • Ocre Dourado & Verde</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 6: Flecha Lótus Ornamental -->
+        <figure class="gallery-item" data-category="delicadas">
+          <img src="assets/img/flechaLotus.png" alt="Flecha Ornamental com Flor de Lótus" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Flecha Ornamental & Lótus</strong>
+            <span>Antebraço • Fineline Preciso & Degradê</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 7: Yeshua Caligrafia -->
+        <figure class="gallery-item" data-category="delicadas">
+          <img src="assets/img/yeshua.png" alt="Caligrafia Autoral Yeshua com Cruz" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Caligrafia Yeshua</strong>
+            <span>Antebraço • Traço de 1 Ponta & Cruz Minimalista</span>
+          </figcaption>
+        </figure>
+
+        <!-- Item 8: Girassol no Punho -->
+        <figure class="gallery-item" data-category="braco">
+          <img src="assets/img/Girasolbraco.png" alt="Girassol no Punho e Antebraço" loading="lazy">
+          <figcaption class="gallery-overlay">
+            <strong>Girassol no Punho</strong>
+            <span>Punho • Linhas Firmes e Saturação Solar</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       5. VITRINE DE FLASHES DISPONÍVEIS (MATRIZES AUTORAIS)
+       =================================================================== -->
+  <section class="section-spacing flashes-section" id="flashes" aria-labelledby="flashes-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-bolt"></i> Tatuou Uma Vez, Aposentou a Matriz</span>
+        <h2 class="font-heading" id="flashes-heading">Flashes Autorais Disponíveis</h2>
+        <p>Projetos autorais prontos com valor fechado para quem não quer fila de espera. Cada flash é tatuado apenas <strong>uma única vez na vida</strong> com certificado de exclusividade.</p>
+      </div>
+
+      <div class="flashes-grid">
+        <!-- Flash 1 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/01_cranio_e_suculentas.png" alt="Flash Crânio & Suculentas" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Crânio & Suculentas #01</h3>
+              <p class="flash-specs">Tamanho ideal: 12 a 16cm • Braço ou Coxa</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 650</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Cr%C3%A2nio%20%26%20Suculentas%20%2301%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 2 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/02_mariposa_da_morte.png" alt="Flash Mariposa da Morte" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Mariposa da Morte #02</h3>
+              <p class="flash-specs">Tamanho ideal: 10 a 14cm • Esterno ou Bíceps</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 580</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Mariposa%20da%20Morte%20%2302%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 3 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/03_serpente_e_peonia.png" alt="Flash Serpente e Peônia" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Serpente & Peônia #03</h3>
+              <p class="flash-specs">Tamanho ideal: 14 a 18cm • Panturrilha ou Antebraço</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 750</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Serpente%20%26%20Pe%C3%B4nia%20%2303%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 4 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge reserved"><i class="fa-solid fa-lock"></i> Reservado</span>
+            <img src="assets/img/04_mascara_hannya.png" alt="Flash Máscara Hannya" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Máscara Hannya #04</h3>
+              <p class="flash-specs">Tatuado para cliente exclusivo • Esgotado</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price" style="text-decoration: line-through; opacity: 0.5;">R$ 850</span>
+              <span class="tag-pill" style="background: rgba(255,255,255,0.05); color: var(--text-muted);">Esgotado</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 5 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/05_pantera_e_adaga.png" alt="Flash Pantera & Adaga" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Pantera & Adaga #05</h3>
+              <p class="flash-specs">Tamanho ideal: 15 a 20cm • Antebraço ou Coxa</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 790</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Pantera%20%26%20Adaga%20%2305%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 6 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/06_adaga_filigrana_e_rosa.png" alt="Flash Adaga Filigrana & Rosa" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Adaga & Rosa Tradicional #06</h3>
+              <p class="flash-specs">Tamanho ideal: 12 a 16cm • Antebraço ou Canela</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 620</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Adaga%20%26%20Rosa%20%2306%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 7 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/07_aguia_e_pergaminho.png" alt="Flash Águia Old School & Pergaminho" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Águia & Pergaminho #07</h3>
+              <p class="flash-specs">Tamanho ideal: 16 a 22cm • Peito, Costas ou Coxa</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 890</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20%C3%81guia%20%26%20Pergaminho%20%2307%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 8 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/08_navio_e_ancora.png" alt="Flash Navio no Mar & Âncora" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Navio & Âncora Náutica #08</h3>
+              <p class="flash-specs">Tamanho ideal: 15 a 20cm • Braço ou Panturrilha</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 850</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Navio%20%26%20%C3%82ncora%20%2308%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 9 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/09_lobo_e_lua.png" alt="Flash Lobo Selvagem & Lua" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Lobo Selvagem & Lua #09</h3>
+              <p class="flash-specs">Tamanho ideal: 13 a 17cm • Ombro ou Coxa</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 680</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Lobo%20%26%20Lua%20%2309%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flash 10 -->
+        <article class="flash-card">
+          <div class="flash-preview">
+            <span class="flash-badge available"><i class="fa-solid fa-check"></i> Disponível</span>
+            <img src="assets/img/10_carpa_koi_oriental.png" alt="Flash Carpa Koi Oriental" loading="lazy">
+          </div>
+          <div class="flash-info">
+            <div>
+              <h3 class="flash-title">Carpa Koi Oriental #10</h3>
+              <p class="flash-specs">Tamanho ideal: 15 a 20cm • Antebraço ou Canela</p>
+            </div>
+            <div class="flash-footer">
+              <span class="flash-price">R$ 780</span>
+              <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20o%20Flash%20Carpa%20Koi%20%2310%20no%20Cais%20Antigo%20Tattoo." target="_blank" class="btn btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+                <i class="fa-brands fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       6. SLIDER ANTES & DEPOIS (COVER-UP / RESTAURAÇÃO)
+       =================================================================== -->
+  <section class="section-spacing coverup-section" id="antes-depois" aria-labelledby="coverup-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-repeat"></i> Cobertura Inteligente</span>
+        <h2 class="font-heading" id="coverup-heading">Transformação e Cobertura (Cover-Up / Restauração)</h2>
+        <p>Arraste o divisor para ver a evolução: desde a tatuagem antiga e desbotada até a restauração monumental com saturação profunda, contraste cirúrgico e fechamento dorsal completo.</p>
+      </div>
+
+      <!-- Caixa do Slider Interativo (Totalmente Responsivo com CSS Clip-Path) -->
+      <div class="ba-slider-box" style="--clip-pct: 50%;">
+        <!-- Imagem do Antes (Fundo) -->
+        <img src="assets/img/antes.png" alt="Tatuagem Antiga Desbotada (Antes)" class="ba-img ba-img-before">
+        <span class="ba-tag before">Antes</span>
+
+        <!-- Imagem do Depois (Sobreposta com Clip-Path Fluido) -->
+        <img src="assets/img/depois.png" alt="Restauração e Cobertura Sólida (Depois)" class="ba-img ba-img-after">
+        <span class="ba-tag after">Depois</span>
+
+        <!-- Linha Divisória Iluminada -->
+        <div class="ba-divider"></div>
+
+        <!-- Botão Divisor Arrastável -->
+        <div class="ba-handle">
+          <i class="fa-solid fa-arrows-left-right"></i>
+        </div>
+
+        <!-- Input Deslizante Transparente -->
+        <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Controle do Comparador Antes e Depois">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       7. CUIDADOS & CICATRIZAÇÃO (AFTERCARE)
+       =================================================================== -->
+  <section class="section-spacing aftercare-section" id="cuidados" aria-labelledby="cuidados-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-heart-pulse"></i> Cuidados Pós-Sessão</span>
+        <h2 class="font-heading">Como Cuidar da Sua Tatuagem Nova</h2>
+        <p>50% da qualidade final de uma tatuagem é o trabalho do artista na bancada. Os outros 50% dependem do seu cuidado durante o primeiro mês de cicatrização.</p>
+      </div>
+
+      <div class="aftercare-grid">
+        <div class="aftercare-step">
+          <div class="step-number">01</div>
+          <h3>Primeiras 48 Horas</h3>
+          <p>Mantenha o filme protetor impermeável pelo período orientado. Ele impede a entrada de bactérias enquanto a derme fecha os microcanais abertos.</p>
+        </div>
+
+        <div class="aftercare-step">
+          <div class="step-number">02</div>
+          <h3>Dias 3 a 14</h3>
+          <p>Lave 3x ao dia com água fria e sabonete neutro bactericida. Aplique uma camada fina (quase invisível) de pomada cicatrizante específica para tattoo.</p>
+        </div>
+
+        <div class="aftercare-step">
+          <div class="step-number">03</div>
+          <h3>Dias 15 a 30</h3>
+          <p>A pele começará a descamar naturalmente. <strong>Nunca arranque as casquinhas</strong> nem coce. Evite piscina, praia, sauna e banhos demorados e quentes.</p>
+        </div>
+
+        <div class="aftercare-step">
+          <div class="step-number">04</div>
+          <h3>Cuidados Vitalícios</h3>
+          <p>Após a cicatrização completa, use protetor solar FPS 50+ sempre que for se expor ao sol. É isso que manterá o contraste do seu Old School impecável para sempre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       8. SIMULADOR & GERADOR DE ORÇAMENTO WHATSAPP
+       =================================================================== -->
+  <section class="section-spacing budget-section" id="orcamento" aria-labelledby="orcamento-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-brands fa-whatsapp"></i> Atendimento Rápido</span>
+        <h2 class="font-heading" id="orcamento-heading">Solicite Seu Orçamento no WhatsApp</h2>
+        <p>Selecione as características da ideia que você quer tatuar para gerar uma mensagem completa e tirar suas dúvidas direto com o tatuador.</p>
+      </div>
+
+      <div class="budget-card">
+        <form id="budget-form">
+          <!-- 1. Ideia / Tema -->
+          <div class="form-group">
+            <label class="form-label"><i class="fa-solid fa-paintbrush text-primary"></i> 1. Qual o Tema ou Ideia Principal?</label>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn style-choice-btn selected" data-value="Pantera Tradicional">Pantera</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Águia Americana">Águia</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Adaga & Rosa">Adaga & Rosa</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Caveira Clássica">Caveira</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Navio & Âncora">Navio / Âncora</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Cover-Up / Cobertura">Cover-Up</button>
+              <button type="button" class="choice-btn style-choice-btn" data-value="Ideia Autoral Personalizada">Outro Projeto</button>
+            </div>
+          </div>
+
+          <!-- 2. Região do Corpo -->
+          <div class="form-group">
+            <label class="form-label"><i class="fa-solid fa-person text-primary"></i> 2. Em Qual Local do Corpo Você Quer Tatuar?</label>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn place-choice-btn selected" data-value="Antebraço">Antebraço</button>
+              <button type="button" class="choice-btn place-choice-btn" data-value="Bíceps / Braço Todo">Braço Todo</button>
+              <button type="button" class="choice-btn place-choice-btn" data-value="Coxa">Coxa</button>
+              <button type="button" class="choice-btn place-choice-btn" data-value="Panturrilha">Panturrilha</button>
+              <button type="button" class="choice-btn place-choice-btn" data-value="Peitoral / Clavícula">Peitoral</button>
+              <button type="button" class="choice-btn place-choice-btn" data-value="Costas">Costas</button>
+            </div>
+          </div>
+
+          <!-- 3. Tamanho Estimado -->
+          <div class="form-group">
+            <label class="form-label"><i class="fa-solid fa-ruler-combined text-primary"></i> 3. Dimensão Aproximada:</label>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn size-choice-btn" data-value="Pequeno (8 a 12cm)">Pequeno (8 a 12cm)</button>
+              <button type="button" class="choice-btn size-choice-btn selected" data-value="Médio (13 a 18cm)">Médio (13 a 18cm)</button>
+              <button type="button" class="choice-btn size-choice-btn" data-value="Grande / Fechamento (20cm+)">Grande (20cm+)</button>
+            </div>
+          </div>
+
+          <!-- 4. Nome e Detalhes Opcionais -->
+          <div class="form-group">
+            <label for="client-name" class="form-label"><i class="fa-solid fa-user text-primary"></i> Seu Nome:</label>
+            <input type="text" id="client-name" class="form-input" placeholder="Como podemos te chamar?" required>
+          </div>
+
+          <div class="form-group">
+            <label for="client-desc" class="form-label"><i class="fa-solid fa-pencil text-primary"></i> Detalhes Extras (Opcional):</label>
+            <textarea id="client-desc" class="form-input" rows="3" placeholder="Ex: 'Quero em preto e cinza com sombra pesada' ou 'Já tenho referências salvas'"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.95rem; font-size: 1.05rem;">
+            <i class="fa-brands fa-whatsapp"></i> Gerar e Enviar no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       9. DEPOIMENTOS REAIS (PROVA SOCIAL GOOGLE 5★)
+       =================================================================== -->
+  <section class="section-spacing reviews-section" id="depoimentos" aria-labelledby="depoimentos-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-star"></i> Avaliações Reais • Google 5.0★</span>
+        <h2 class="font-heading">O Que Quem Já Tatuou Fala</h2>
+        <p>A confiança de quem já passou pela nossa bancada e carrega nossa arte na pele com orgulho.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <header class="review-header">
+            <div class="review-stars" aria-label="Avaliação 5 estrelas">
+              <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </header>
+          <blockquote>
+            <p class="review-text">"Fiz uma pantera tradicional no antebraço no Cais Antigo Tattoo. O traço é régua pura! Sessão super tranquila, ateliê impecável de limpo e cicatrização perfeita. Já estou planejando a próxima."</p>
+          </blockquote>
+          <footer>
+            <div class="review-author">
+              <cite><strong>Lucas Mendes</strong></cite>
+              <span>Pantera no Antebraço • São Paulo</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <header class="review-header">
+            <div class="review-stars" aria-label="Avaliação 5 estrelas">
+              <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </header>
+          <blockquote>
+            <p class="review-text">"Tinha uma tatuagem de 2015 horrível no ombro. O Cais Antigo Tattoo montou um projeto de adaga e rosas que cobriu 100% sem sobrar nenhum vestígio do desenho antigo. O trabalho dele em cover-up é surreal."</p>
+          </blockquote>
+          <footer>
+            <div class="review-author">
+              <cite><strong>Mariana Castro</strong></cite>
+              <span>Cover-Up no Ombro • Santos/SP</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <header class="review-header">
+            <div class="review-stars" aria-label="Avaliação 5 estrelas">
+              <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </header>
+          <blockquote>
+            <p class="review-text">"Ambiente muito acolhedor, sem aquela afobação de estúdio comercial de shopping. O tatuador do Cais Antigo explica cada etapa, os materiais foram todos abertos na minha frente e o pós-venda foi 10/10."</p>
+          </blockquote>
+          <footer>
+            <div class="review-author">
+              <cite><strong>Gabriel Ferraz</strong></cite>
+              <span>Águia no Peitoral • Santo André/SP</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       10. FAQ (DÚVIDAS FREQUENTES ACCORDION)
+       =================================================================== -->
+  <section class="section-spacing faq-section" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag-pill"><i class="fa-solid fa-circle-question"></i> Dúvidas Frequentes</span>
+        <h2 class="font-heading">Perguntas Mais Comuns</h2>
+        <p>Tire suas dúvidas sobre valores, agendamento, durabilidade e processo da sessão.</p>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Quanto custa uma tatuagem Old School autoral?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>O valor depende do tamanho, complexidade do desenho e região do corpo. Nossos flashes prontos começam a partir de R$ 500, enquanto projetos de médio e grande porte têm orçamento personalizado após análise anatômica. Todos os valores incluem materiais 100% descartáveis e película especial de cicatrização.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Tatuagem tradicional desbota ou perde a definição com o tempo?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Não! Esse é exatamente o ponto forte do estilo tradicional. O uso de linhas espessas ("Bold Will Hold") e pigmentos densos em profundidade dérmica correta (1.5mm) garante que a tatuagem mantenha a legibilidade mesmo após 20 ou 30 anos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Como funciona o agendamento e reserva de horário?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Para reservar a data na agenda e iniciar a criação do desenho autoral, solicitamos um sinal de 30% do valor do projeto, que é abatido integralmente no dia da sessão. O pagamento do restante pode ser feito em dinheiro, Pix ou cartão de crédito parcelado.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Posso levar referências do Pinterest para você fazer?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Referências são muito bem-vindas para entendermos a estética que você gosta! No entanto, <strong>não copiamos o trabalho de outros tatuadores</strong>. Criamos uma versão exclusiva e autoral respeitando as referências que você trouxer.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Quais os cuidados recomendados para o dia da sessão?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Durma bem na noite anterior, faça uma boa refeição antes de vir e beba bastante água. Não consuma bebidas alcoólicas nas 24h anteriores (o álcool afina o sangue e atrapalha a absorção da tinta). Venha com roupas confortáveis que facilitem o acesso à região que será tatuada.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main><!-- /#conteudo-principal -->
+
+  <!-- ===================================================================
+       11. RODAPÉ INSTITUCIONAL
+       =================================================================== -->
+  <footer class="main-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Coluna 1: Marca & Endereço -->
+        <div class="footer-col">
+          <div class="logo-brand" style="margin-bottom: 1.2rem;">
+            <div class="logo-icon"><i class="fa-solid fa-anchor"></i></div>
+            <div class="logo-text">
+              <span class="font-heading" style="font-size: 1.25rem; font-weight: 800; color: #fff;">CAIS ANTIGO</span>
+              <span style="font-size: 0.65rem; color: var(--primary); letter-spacing: 0.16em;">OLD SCHOOL TATTOO</span>
+            </div>
+          </div>
+          <p>
+            Ateliê privado dedicado à arte tradicional, tatuagens autorais e restauração de peças antigas com rigor cirúrgico de biossegurança.
+          </p>
+          <address class="footer-address">
+            <p style="margin-top: 0.85rem; font-size: 0.84rem; color: var(--primary);">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Av. Paulista, 1500 - Bela Vista, São Paulo - SP
+            </p>
+          </address>
+        </div>
+
+        <!-- Coluna 2: Links Rápidos -->
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre o Tatuador</a></li>
+            <li><a href="#galeria">Galeria Autoral</a></li>
+            <li><a href="#flashes">Flashes da Semana</a></li>
+            <li><a href="#antes-depois">Antes & Depois</a></li>
+            <li><a href="#cuidados">Guia de Cicatrização</a></li>
+            <li><a href="#orcamento">Pedir Orçamento</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: Horários & Contato -->
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <p style="margin-bottom: 0.5rem;"><i class="fa-regular fa-clock text-primary" aria-hidden="true"></i> Terça a Sexta: <time datetime="10:00">10h</time> às <time datetime="20:00">20h</time></p>
+          <p style="margin-bottom: 1rem;"><i class="fa-regular fa-clock text-primary" aria-hidden="true"></i> Sábados: <time datetime="10:00">10h</time> às <time datetime="18:00">18h</time></p>
+          <p style="margin-bottom: 0.5rem; font-weight: 700; color: #fff;"><i class="fa-brands fa-whatsapp text-primary"></i> (11) 93753-9358</p>
+          <p style="margin-bottom: 1.2rem; font-size: 0.8rem; color: var(--text-muted);">*Atendimento exclusivamente com horário agendado.</p>
+          <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Cais%20Antigo%20Tattoo%20Studio." target="_blank" class="btn btn-outline" style="width: 100%; font-size: 0.85rem; padding: 0.6rem 1rem;">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Direto
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cais Antigo Tattoo Studio • Todos os direitos reservados.</span>
+        <span>Arte autoral sob medida • Biossegurança ANVISA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="https://wa.me/5511937539358?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Cais%20Antigo%20Tattoo%20e%20gostaria%20de%20conversar%20sobre%20uma%20ideia%20de%20tatuagem." target="_blank" class="floating-whatsapp" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Lightbox Modal para Visualização em Tela Cheia -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Fechar Foto">&times;</button>
+      <img src="" alt="Tatuagem em Alta Resolução" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- JavaScript Principal -->
+  <script src="js/app.js"></script>
+</body>
+</html>

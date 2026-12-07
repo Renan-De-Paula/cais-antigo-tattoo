@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <filter id="inkHannya" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="0.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g fill="none" stroke="#121316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#inkHannya)">
+    <!-- Chifres Demoníacos -->
+    <path d="M185,150 C160,90 120,50 85,45 C80,75 110,130 160,165 Z" fill="#121316" fill-opacity="0.2" stroke-width="3.5"/>
+    <path d="M315,150 C340,90 380,50 415,45 C420,75 390,130 340,165 Z" fill="#121316" fill-opacity="0.2" stroke-width="3.5"/>
+    <!-- Rosto e Crânio Hannya -->
+    <path d="M165,160 C150,220 140,280 160,330 C180,380 220,420 250,440 C280,420 320,380 340,330 C360,280 350,220 335,160 C300,175 200,175 165,160 Z" fill="#121316" fill-opacity="0.08" stroke-width="4"/>
+    <!-- Sobrancelhas Agressivas -->
+    <path d="M175,205 C200,185 235,215 245,225" stroke-width="4"/>
+    <path d="M325,205 C300,185 265,215 255,225" stroke-width="4"/>
+    <!-- Olhos Penetrantes Dourados/Pretos -->
+    <circle cx="210" cy="225" r="14" fill="#121316" stroke-width="3"/>
+    <circle cx="210" cy="225" r="6" fill="#fff"/>
+    <circle cx="290" cy="225" r="14" fill="#121316" stroke-width="3"/>
+    <circle cx="290" cy="225" r="6" fill="#fff"/>
+    <!-- Nariz Achatado Oriental -->
+    <path d="M250,225 L242,265 C235,275 265,275 258,265 Z" fill="#121316" stroke-width="2.5"/>
+    <!-- Boca Monstruosa e Presas -->
+    <path d="M180,310 C210,360 290,360 320,310 C290,325 210,325 180,310 Z" fill="#121316" stroke-width="3.5"/>
+    <!-- Presas Inferiores -->
+    <polygon points="195,310 205,270 215,315" fill="#fff" stroke="#121316" stroke-width="2.5"/>
+    <polygon points="305,310 295,270 285,315" fill="#fff" stroke="#121316" stroke-width="2.5"/>
+    <!-- Dentes Centrais -->
+    <path d="M225,320 L225,335 M240,322 L240,338 M250,322 L250,338 M260,322 L260,338 M275,320 L275,335" stroke-width="2.5"/>
+    <!-- Chamas e Fumaça Tradicional -->
+    <path d="M120,240 C90,220 95,180 125,190 C110,160 140,150 150,175" stroke-width="2.5"/>
+    <path d="M380,240 C410,220 405,180 375,190 C390,160 360,150 350,175" stroke-width="2.5"/>
+    <circle cx="250" cy="115" r="30" stroke-width="1.8" stroke-dasharray="5,3"/>
+  </g>
+</svg>
